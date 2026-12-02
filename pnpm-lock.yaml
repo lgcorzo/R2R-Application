@@ -268,8 +268,8 @@ importers:
         specifier: 18.3.1
         version: 18.3.1(react@18.3.1)
       react-dropzone:
-        specifier: ^20.2.0
-        version: 20.2.0(@types/react@18.3.3)(react@18.3.1)
+        specifier: ^20.2.1
+        version: 20.2.1(@types/react@18.3.3)(react@18.3.1)
       react-hook-form:
         specifier: ^7.91.0
         version: 7.91.0(@types/react@18.3.3)(react@18.3.1)
@@ -4089,8 +4089,8 @@ packages:
     resolution: {integrity: sha512-7Gps/XWymbLk2QLYK4NzpMOrYjMhdIxXuIvy2QBsLE6ljuodKvdkWs/cpyJJ3CVIVpH0Oi1Hvg1ovbMzLdFBBg==}
     engines: {node: ^10.12.0 || >=12.0.0}
 
-  file-selector@5.0.2:
-    resolution: {integrity: sha512-1hAy178VaMCWWj/vSUITOTpLWH1PoGW3eO7i3kPIppuSyOHBm3o1cHq+CvKAM5hQKQXlazrDt/3K1HCXgs7MpQ==}
+  file-selector@5.0.3:
+    resolution: {integrity: sha512-d15nlW+KKq82TlItRvCHtJ8NXCX0nwz2SEUR1MOT8W50c5q2se551ZFdhITFrWohl/5wbRPfMMF9jq4Oj1xRGQ==}
     engines: {node: '>= 22'}
 
   fill-range@7.1.1:
@@ -5329,8 +5329,8 @@ packages:
     peerDependencies:
       react: ^18.3.1
 
-  react-dropzone@20.2.0:
-    resolution: {integrity: sha512-FRlcSp6UFT9Etg57U4+g6O6qF/jH7sUh2Hz67lQlrZJa/3FjfAFvw7DwDSItiG2vBUXTdh2wroEwXPPg7o/jkg==}
+  react-dropzone@20.2.1:
+    resolution: {integrity: sha512-8ldzI42a+iz6jlC5t0HoOO5ce65dU8ZGo8ZpesL2E57JByC8LBUieMrkGj97YYfgMaYKwkhpkfYxKOCKAekywA==}
     engines: {node: '>= 22'}
     peerDependencies:
       '@types/react': '*'
@@ -10034,7 +10034,7 @@ snapshots:
     dependencies:
       flat-cache: 3.2.0
 
-  file-selector@5.0.2: {}
+  file-selector@5.0.3: {}
 
   fill-range@7.1.1:
     dependencies:
@@ -11416,10 +11416,10 @@ snapshots:
       react: 18.3.1
       scheduler: 0.23.2
 
-  react-dropzone@20.2.0(@types/react@18.3.3)(react@18.3.1):
+  react-dropzone@20.2.1(@types/react@18.3.3)(react@18.3.1):
     dependencies:
       attr-accept: 4.0.1
-      file-selector: 5.0.2
+      file-selector: 5.0.3
       react: 18.3.1
     optionalDependencies:
       '@types/react': 18.3.3

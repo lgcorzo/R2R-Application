@@ -21,23 +21,26 @@ export function KnowledgeGraphTab({
   });
 
   useEffect(() => {
+    const el = graphContainerRef.current;
+    if (!el) return;
+
     const updateDimensions = () => {
-      if (graphContainerRef.current) {
-        const width = graphContainerRef.current.offsetWidth;
-        const height = graphContainerRef.current.offsetHeight;
+      const width = el.offsetWidth;
+      const height = el.offsetHeight;
+      if (width > 0 && height > 0) {
         setContainerDimensions({ width, height });
       }
     };
 
     updateDimensions();
-    const timeoutId = setTimeout(updateDimensions, 100);
-    window.addEventListener('resize', updateDimensions);
+
+    const observer = new ResizeObserver(updateDimensions);
+    observer.observe(el);
 
     return () => {
-      window.removeEventListener('resize', updateDimensions);
-      clearTimeout(timeoutId);
+      observer.disconnect();
     };
-  }, []);
+  }, [loading]);
 
   if (loading) {
     return (

@@ -156,7 +156,7 @@
     "posthog-js": "^1.404.1",
     "r2r-js": "0.4.43",
     "react": "18.3.1",
-    "react-chartjs-2": "^5.3.0",
+    "react-chartjs-2": "^6.0.0",
     "react-day-picker": "^9.11.2",
     "react-dom": "18.3.1",
     "react-dropzone": "^20.2.1",

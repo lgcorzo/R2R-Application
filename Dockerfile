@@ -25,8 +25,16 @@ RUN cp -rf node_modules/.pnpm/meriyah*/node_modules/meriyah/dist/* .next/standal
 FROM node:22-alpine AS runner
 WORKDIR /app
 
-# Enable Corepack for pnpm
-RUN corepack enable && corepack prepare pnpm@10.24.0 --activate
+# Apply OS security updates and strip unused package managers from runtime image
+RUN apk upgrade --no-cache && \
+    rm -rf /usr/local/lib/node_modules/npm \
+           /usr/local/lib/node_modules/corepack \
+           /usr/local/bin/npm \
+           /usr/local/bin/npx \
+           /usr/local/bin/corepack \
+           /opt/yarn* \
+           /usr/local/bin/yarn \
+           /usr/local/bin/yarnpkg
 
 # Set node environment to production
 ENV NODE_ENV=production

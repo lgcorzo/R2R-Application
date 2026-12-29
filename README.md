@@ -1,3 +1,5 @@
+> **Attribution / Fork Notice:** Derived from upstream **SciPhi-AI/R2R**. See [`FORK_NOTICE.md`](FORK_NOTICE.md) for provenance and license details.
+
 <h2 align="center">
 R2R Dashboard & Developer Workbench
 </h2>

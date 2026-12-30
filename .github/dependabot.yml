@@ -1,6 +1,17 @@
 version: 2
 updates:
-  - package-ecosystem: 'npm'
-    directory: '/'
-    schedule:
-      interval: 'weekly'
+- package-ecosystem: npm
+  directory: /
+  schedule:
+    interval: weekly
+    day: tuesday
+    time: "03:30"
+    timezone: UTC
+  open-pull-requests-limit: 3
+  groups:
+    npm-minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch

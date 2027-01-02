@@ -134,7 +134,7 @@ Secure ingress backed by OAuth2 Proxy and OpenZiti zero-trust overlay (`https://
 
 ## 🏭 Dark Gravity Autonomous CA/CD Factory Integration
 
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, the **R2R Dashboard** serves as the primary **Human-in-the-Loop (HITL) Mission Control & Semantic Memory Portal**. While autonomous agents execute code and planning pipelines headlessly, human engineers and automated supervisors utilize the dashboard to audit, inspect, and benchmark the factory's semantic corporate memory in real time.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, the **R2R Dashboard** serves as the primary **Human-in-the-Loop (HITL) Mission Control & Semantic Memory Portal**. While autonomous agents execute code and planning pipelines headlessly, human engineers and automated supervisors utilize the dashboard to audit, inspect, and benchmark the factory's semantic corporate memory in real time.
 
 <p align="center">
   <img src="docs/images/r2r_dark_factory_architecture.png" alt="Dark Gravity Factory - R2R Architecture" width="100%" />
